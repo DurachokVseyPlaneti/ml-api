@@ -1,0 +1,7 @@
+flask
+flask-cors
+gunicorn
+scikit-learn==ВЕРСИЯ_ИЗ_ЯЧЕЙКИ_2
+numpy==ВЕРСИЯ_ИЗ_ЯЧЕЙКИ_2
+scipy==ВЕРСИЯ_ИЗ_ЯЧЕЙКИ_2
+joblib==ВЕРСИЯ_ИЗ_ЯЧЕЙКИ_2
